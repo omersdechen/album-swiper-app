@@ -73,6 +73,22 @@ Use this checklist and update it.
 
 [x] Grid display of selected photos  
 [x] Back button  
+[x] Interactive photo grid (tap to view full res)  
+[x] Multi-select functionality  
+[x] Selection actions (remove from album, etc.)  
+[x] Full-screen image viewer  
+
+### Phase 2 — Device Photos
+
+[ ] Media library permission  
+[ ] Load device photos  
+[ ] Replace sample images with real photos  
+
+### Phase 3 — Album Creation
+
+[ ] Create album functionality  
+[ ] Save selected photos to album  
+[ ] Album management UI  
 
 ## Reporting Format
 
